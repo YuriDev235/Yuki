@@ -1,0 +1,12 @@
+
+# Segredos do bot
+.env
+.env.*
+!.env.example
+config/.env
+
+# Dependências do Node.js
+node_modules/
+
+# Configurações locais do bot
+data/config.json
