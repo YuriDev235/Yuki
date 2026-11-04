@@ -29,6 +29,9 @@ client.on(Events.InteractionCreate, async interaction => {
 
         if (!interaction.replied && !interaction.deferred) {
             await interaction.reply({
-                content: "Opa! Deu erro ao executar essa interação.",
+                content: "Olha que beleza essa carniça nao funcionou",
                 ephemeral: true
             });
+        }
+    }
+})
