@@ -10,3 +10,5 @@ node_modules/
 
 # Configurações locais do bot
 data/config.json
+
+src/database/*.db

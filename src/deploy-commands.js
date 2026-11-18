@@ -38,7 +38,7 @@ async function main() {
             { body: commands }
         );
 
-        console.log('Comandos registrados com sucesso! 🌸');
+        console.log('Comandos registrados com sucesso! ');
     } catch (error) {
         console.error('Erro ao registrar comandos:', error);
     }
