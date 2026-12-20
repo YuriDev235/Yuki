@@ -4,10 +4,6 @@ module.exports = (client) => {
     client.on(Events.InteractionCreate, async interaction => {
         //configurar.js
         
-        
-
-    
-
         // caraocoroaevents.js
         try {
             // Se for um clique em um botão
@@ -63,7 +59,11 @@ module.exports = (client) => {
 
             if (!interaction.replied && !interaction.deferred) {
                 await interaction.reply({
+<<<<<<< HEAD
                     content: "Olha so essa carniça NAO QUER FUNCIONAR.",
+=======
+                    content: "Olha Essa Carniça NAO QUE FUNCIONAR",
+>>>>>>> main
                     ephemeral: true
                 });
             }
