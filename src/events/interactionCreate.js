@@ -63,7 +63,7 @@ module.exports = (client) => {
 
             if (!interaction.replied && !interaction.deferred) {
                 await interaction.reply({
-                    content: "Opa! Deu erro ao executar essa interação.",
+                    content: "Olha so essa carniça NAO QUER FUNCIONAR.",
                     ephemeral: true
                 });
             }
