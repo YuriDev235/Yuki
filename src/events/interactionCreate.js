@@ -59,7 +59,14 @@ module.exports = (client) => {
 
             if (!interaction.replied && !interaction.deferred) {
                 await interaction.reply({
+<<<<<<< Updated upstream
                     content: "Olha Essa Carniça NAO QUE FUNCIONAR",
+=======
+
+                    content: "Olha so essa carniça NAO QUER FUNCIONAR.",
+                    
+
+>>>>>>> Stashed changes
                     ephemeral: true
                 });
             }
