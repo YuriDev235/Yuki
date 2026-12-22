@@ -10,7 +10,7 @@ const {
 module.exports = {
     data: new SlashCommandBuilder()
         .setName("ppt")
-        .setDescription("Jogue Pedra Papel ou Tesoura Contra o Bot"),
+        .setDescription("[Diversao]Jogue Pedra Papel ou Tesoura Contra o Bot"),
 
     async execute(interaction) {
 

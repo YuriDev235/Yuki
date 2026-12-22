@@ -4,7 +4,7 @@ const { SlashCommandBuilder } = require('discord.js');
 module.exports = {
     data: new SlashCommandBuilder()
         .setName('parouimpar')
-        .setDescription('Descubra se um número é par ou ímpar!')
+        .setDescription('[Diversao]Descubra se um número é par ou ímpar!')
         .addIntegerOption(option =>
             option
                 .setName('numero')

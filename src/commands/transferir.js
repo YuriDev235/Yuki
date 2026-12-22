@@ -12,7 +12,7 @@ const { db, criarUsuario } = require("../database/database");
 module.exports = {
     data: new SlashCommandBuilder()
         .setName("transferir")
-        .setDescription("Transfira memecoins para alguém do servidor!")
+        .setDescription("[Diversao]Transfira memecoins para alguém do servidor!")
 
         .addUserOption(option =>
             option

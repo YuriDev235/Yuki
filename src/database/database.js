@@ -9,7 +9,8 @@ console.log('Yuki DB conectado!');
 db.prepare(`
     CREATE TABLE IF NOT EXISTS usuarios (
         id TEXT PRIMARY KEY,
-        saldo INTEGER DEFAULT 0
+        saldo INTEGER DEFAULT 0,
+        ultimo_daily INTEGER DEFAULT 0
     )
 `).run();
 

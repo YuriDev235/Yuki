@@ -13,7 +13,7 @@ const path = require('node:path');
 module.exports = {
     data: new SlashCommandBuilder()
         .setName('caraoucoroa')
-        .setDescription('Jogue cara ou coroa com seus amigos!'),
+        .setDescription('[Diversao]Jogue cara ou coroa com seus amigos!'),
 
     async execute(interaction) {
         const imagem = new AttachmentBuilder(

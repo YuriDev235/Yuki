@@ -12,7 +12,7 @@ const path = require("node:path");
 module.exports = {
     data: new SlashCommandBuilder()
         .setName("girarodado")
-        .setDescription("Gire o dado e veja qual número vai cair"),
+        .setDescription("[Diversao]Gire o dado e veja qual número vai cair"),
 
     async execute(interaction) {
         const imagem = new AttachmentBuilder(

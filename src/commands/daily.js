@@ -3,6 +3,14 @@ const { criarUsuario } = require('../database/database');
 
 const path = require("node:path");
 
+function verificarUltimoDaily(ultimoDaily) {
+    const agora = Date.now();
+
+    const cooldown = 24 * 60 * 60 * 1000;
+
+    return agora - ultimoDaily >= cooldown;
+}
+
 module.exports = {
     data:new SlashCommandBuilder()
         .setName("daily")

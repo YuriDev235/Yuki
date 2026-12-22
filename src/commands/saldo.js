@@ -4,7 +4,7 @@ const {SlashCommandBuilder,ButtonStyle,ButtonBuilder, EmbedBuilder} = require("d
 module.exports={
     data:new SlashCommandBuilder()
         .setName("saldo")
-        .setDescription("veja que saldo voce esta no momento"),
+        .setDescription("[Economia] veja quantos memecoins voce tem!"),
     async execute(interaction){
         
             criarUsuario(interaction.user.id);
