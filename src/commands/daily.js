@@ -21,10 +21,10 @@ module.exports = {
         const embed = new EmbedBuilder()
             .setTitle("Daily!")
             .setColor(0x279c00)
-            .setImage("attachment://bau_desenhado.avif")
+            .setImage("attachment://bau_desenhado.png")
             .setDescription("opa um bau! clique no botao para resgata-lo!");
         const imagem = new AttachmentBuilder(
-            path.join(__dirname, "../../assets/images/bau_desenhado.avif")
+            path.join(__dirname, "../../assets/images/bau_desenhado.png")
         );
         const botao = new ButtonBuilder()
             .setCustomId("botao")
